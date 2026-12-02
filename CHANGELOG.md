@@ -1,5 +1,7 @@
 # Changelog
 
+## [Unreleased]
+
 ## [2.0.0] - 2026-11-25
 
 ### Summary:
@@ -47,3 +49,9 @@ Reduce global id lookups to aid performance on large projects.
 ## [1.1.0] - 2026-07-17
 
 - Initial non-wip release. See README.md
+
+[Unreleased]: https://github.com/Janooba/inspector-history/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/Janooba/inspector-history/compare/v1.1.2...v2.0.0
+[1.1.2]: https://github.com/Janooba/inspector-history/compare/v1.1.1...v1.1.2
+[1.1.1]: https://github.com/Janooba/inspector-history/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/Janooba/inspector-history/releases/tag/v1.1.0
